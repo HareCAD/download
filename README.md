@@ -9,7 +9,7 @@ Henüz yayımlanmış sürüm yoktur.
 
 | Program | Sürüm etiketi |
 |---|---|
-| HareCAD Prefabrik | `prefabrik-v…` |
+| HareCAD Precast | `precast-v…` |
 
 ## Sistem gereksinimi
 
