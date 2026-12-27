@@ -5,11 +5,11 @@ Bu depo HareCAD programlarının **kurulum dosyalarını ve sürüm notlarını*
 ## Nereden indirilir?
 
 Kurulum dosyaları [Releases](https://github.com/HareCAD/download/releases) sayfasında yayımlanır.
-Henüz yayımlanmış sürüm yoktur.
 
 | Program | Sürüm etiketi |
 |---|---|
 | HareCAD Precast | `precast-v…` |
+| HareCAD Light Steel | [`hafifcelik-v0.15.1`](https://github.com/HareCAD/download/releases/tag/hafifcelik-v0.15.1) · [İndir](https://github.com/HareCAD/download/releases/download/hafifcelik-v0.15.1/HareCAD_Light_Steel_Kurulum_0.15.1.exe) |
 
 ## Sistem gereksinimi
 
